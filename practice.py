@@ -5,7 +5,10 @@ while True:
 
     if command in ("MOVE", "REPORT","FINISH"):
         if command == "MOVE":
-            x += 1
+            if x < 5:
+                x += 1
+            elif x == 5 :
+                print ("Invalid input: the robot cannot move any further")
         if command == "REPORT":
             print(x,y)
         if command =="FINISH":
