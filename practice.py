@@ -1,15 +1,24 @@
-(x, y, f) = (0, 0, "East")
-direction = ["North", "East", "South", "West"]
+(x, y, f) = (0, 0, "EAST")
+direction = ["NORTH", "EAST", "SOUTH", "WEST"]
+move = {"NORTH": (0, 1, 0),"EAST": (1, 0, 0), "SOUTH": (0, -1, 0), "WEST": (-1, 0, 0)}
+
 
 while True:
     command = input("Next Command:")
 
     if command in ("MOVE", "RIGHT", "LEFT", "REPORT","FINISH"):
         if command == "MOVE":
-            if x < 5:
-                x += 1
-            elif x == 5 :
-                print ("Invalid input: the robot cannot move any further")
+            xmod = int(x + move[f][0])
+            ymod = int(y + move[f][1])
+
+            if xmod <= 5 and xmod >= 0:
+                x = xmod
+            else:
+                print("Invalid input: the robot cannot move any further")
+            if ymod <= 5 and ymod >= 0:
+                y = ymod
+            else:
+                print("Invalid input: the robot cannot move any further")
         if command == "RIGHT":
             #turn right
             f = direction[(direction.index(f) + 1) % len(direction)]
