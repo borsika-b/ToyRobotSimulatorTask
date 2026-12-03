@@ -2,11 +2,13 @@
 direction = ["NORTH", "EAST", "SOUTH", "WEST"]
 move = {"NORTH": (0, 1, 0),"EAST": (1, 0, 0), "SOUTH": (0, -1, 0), "WEST": (-1, 0, 0)}
 
-q, a, b, c = input("Where would you like the robot to start: ").split()
-if q == "PLACE":
-    (x, y, f) = (int(a), int(b), str(c))
-else:
-    print("Invalid input: please choose a starting position")
+while True:
+    q, a, b, c = input("Where would you like the robot to start: ").split()
+    if (q == "PLACE") and int(a) <= 5 and int(a) >= 0 and int(b) <= 5 and int(b) >= 0:
+        (x, y, f) = (int(a), int(b), str(c))
+        break
+    else:
+        print("Invalid input: please choose a starting position")
 
 
 while True:
