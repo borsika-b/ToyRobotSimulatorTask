@@ -4,7 +4,7 @@ move = {"NORTH": (0, 1, 0),"EAST": (1, 0, 0), "SOUTH": (0, -1, 0), "WEST": (-1, 
 
 while True:
     q, a, b, c = input("Where would you like the robot to start: ").split()
-    if (q == "PLACE") and int(a) <= 5 and int(a) >= 0 and int(b) <= 5 and int(b) >= 0:
+    if (q == "PLACE") and int(a) <= 5 and int(a) >= 0 and int(b) <= 5 and int(b) >= 0 and c in direction:
         (x, y, f) = (int(a), int(b), str(c))
         break
     else:
