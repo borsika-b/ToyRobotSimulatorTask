@@ -4,13 +4,13 @@ Run python ToyRobot.py in terminal
 
 When the simulation first starts it will ask you to choose a starting position for the robot which must be given in the valid format:
 
-  PLACE X,Y,F /PLACE X Y F (with X and Y representing a number between 0 and 5 while F represents a direcrtion NORTH, EAST, SOUTH, WEST)
+  PLACE X,Y,F /PLACE X Y F (with X and Y representing a number between 0 and 5 while F represents a direction NORTH, EAST, SOUTH, WEST)
   
 if you do not give a valid place command in this format the simulation will keep asking for one before moving on 
 
 After this you will be repeatedly asked for a command to be entered, until you choose to finish the simulation. Acceptable commands include:
 
-- PLACE X,Y,F /PLACE X Y F (with X and Y representing a number between 0 and 5 while F represents a direcrtion NORTH, EAST, SOUTH, WEST)
+- PLACE X,Y,F /PLACE X Y F (with X and Y representing a number between 0 and 5 while F represents a direction NORTH, EAST, SOUTH, WEST)
 - MOVE
 - RIGHT
 - LEFT 
