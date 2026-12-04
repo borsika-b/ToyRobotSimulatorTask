@@ -51,7 +51,7 @@ while True:
             f = direction[(direction.index(f) - 1) % len(direction)]
         if command == ["REPORT"]:
             # print output of x and y coordinates as well as the direction the robot is facing
-            print(x, y, f)
+            print(x,",", y, ",", f)
 
         if command == ["FINISH"]:
             #end simulation
