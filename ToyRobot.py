@@ -12,7 +12,7 @@ while True:
     #check that the input has been split into 4 and that they are in the correct format and within bounds and place the robot in that position, otherwise print invalid input and ask again
     if len(command) == 4:
         (q, a, b, c) = command
-        if (q == "PLACE") and (int(a) <= 5) and (int(a) >= 0) and (int(b) <= 5) and (int(b) >= 0) and (c in direction):
+        if (q == "PLACE") and (int(a) <= 4) and (int(a) >= 0) and (int(b) <= 4) and (int(b) >= 0) and (c in direction):
             (x, y, f) = (int(a), int(b), str(c))
             break
         else:
@@ -34,12 +34,12 @@ while True:
             y_new = int(y + move[f][1])
 
             #check that new x value is within bounds otherwise print invalid output
-            if 0 <= x_new  <= 5 :
+            if 0 <= x_new  <= 4 :
                 x = x_new
             else:
                 print("Invalid input: the robot cannot move any further")
             #check that new y value is within bounds otherwise print invalid output
-            if 0 <= y_new  <= 5:
+            if 0 <= y_new  <= 4:
                 y = y_new
             else:
                 print("Invalid input: the robot cannot move any further")
@@ -60,11 +60,11 @@ while True:
     #if the command has four parts check whether it is an acceptable place command and perform it otherwise print invalid input and ask again
     elif len(command) == 4:
         (q, a, b, c) = command
-        if (q == "PLACE") and (int(a) <= 5) and (int(a) >= 0) and (int(b) <= 5) and (int(b) >= 0) and (c in direction):
+        if (q == "PLACE") and (int(a) <= 4) and (int(a) >= 0) and (int(b) <= 4) and (int(b) >= 0) and (c in direction):
             (x, y, f) = (int(a), int(b), str(c))
         else:
             print("Invalid Input")
 
-    #if the command has any other number of parts print invalid input and ask again 
+    #if the command has any other number of parts print invalid input and ask again
     else:
         print("Invalid Input")
