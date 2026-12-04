@@ -12,7 +12,8 @@ while True:
     #check that the input has been split into 4 and that they are in the correct format and within bounds and place the robot in that position, otherwise print invalid input and ask again
     if len(command) == 4:
         (q, a, b, c) = command
-        if (q == "PLACE") and (int(a) <= 4) and (int(a) >= 0) and (int(b) <= 4) and (int(b) >= 0) and (c in direction):
+        if (q == "PLACE") and (0 <= int(a) <= 4) and (0 <= int(b) <= 4) and (c in direction):
+            
             (x, y, f) = (int(a), int(b), str(c))
             break
         else:
@@ -60,7 +61,7 @@ while True:
     #if the command has four parts check whether it is an acceptable place command and perform it otherwise print invalid input and ask again
     elif len(command) == 4:
         (q, a, b, c) = command
-        if (q == "PLACE") and (int(a) <= 4) and (int(a) >= 0) and (int(b) <= 4) and (int(b) >= 0) and (c in direction):
+        if (q == "PLACE") and (0 <= int(a) <= 4) and (0 <= int(b) <= 4) and (c in direction):
             (x, y, f) = (int(a), int(b), str(c))
         else:
             print("Invalid Input")
