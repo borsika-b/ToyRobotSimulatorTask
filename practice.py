@@ -29,18 +29,18 @@ while True:
     if len(command) == 1 and command in (["MOVE"], ["RIGHT"], ["LEFT"], ["REPORT"], ["FINISH"]):
         if command == ["MOVE"]:
             #modify x coordinate according to direction f
-            xmod = int(x + move[f][0])
+            x_new = int(x + move[f][0])
             #modify y coordinate according to direction f
-            ymod = int(y + move[f][1])
+            y_new = int(y + move[f][1])
 
             #check that new x value is within bounds otherwise print invalid output
-            if xmod <= 5 and xmod >= 0:
-                x = xmod
+            if 0 <= x_new  <= 5 :
+                x = x_new
             else:
                 print("Invalid input: the robot cannot move any further")
             #check that new y value is within bounds otherwise print invalid output
-            if ymod <= 5 and ymod >= 0:
-                y = ymod
+            if 0 <= y_new  <= 5:
+                y = y_new
             else:
                 print("Invalid input: the robot cannot move any further")
         if command == ["RIGHT"]:
