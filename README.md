@@ -17,4 +17,4 @@ After this you will be repeatedly asked for a command to be entered, until you c
 - REPORT
 - FINISH
 
-I chose to add a finish command, which will be the only command that ends the simulation. If you enter an command that is not valid the simulation will print "Invalid Input" and ask again for a command without changing the position of the robot. I found this to be the very useful when testing the simulation as you can keep testing different commands without ending the simulation, and still end the simulation whenever you would like independently of the commands previously given. 
+I chose to add a finish command, which will be the only command that ends the simulation. If you enter a command that is not valid the simulation will print "Invalid Input" and ask again for a command without changing the position of the robot. I found this to be very useful when testing the simulation as you can keep testing different commands without ending the simulation, and still end the simulation whenever you would like independently of the commands previously given. 
